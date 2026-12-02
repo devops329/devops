@@ -111,7 +111,7 @@ Experiment with chaos testing by performing the following steps:
    ```
 
 1. Ensure you have a dashboard or metrics view that clearly displays the increase in error rates during chaos.
-1. Create an On-Call alert that triggers when the error rate spikes due to the chaos injection.
+1. Create an [Grafana Alerts](../grafanaAlerts/grafanaAlerts.md) that triggers when the error rate spikes due to the chaos injection.
 1. Deploy your updated JWT Pizza Service to production.
 1. Simulate baseline traffic to the service. (Refer to the [simulating traffic](simulatingTraffic/simulatingTraffic.md) guide for examples.)
 1. Trigger the chaos via the API.
