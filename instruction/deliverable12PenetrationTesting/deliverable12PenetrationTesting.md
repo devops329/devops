@@ -123,7 +123,7 @@ This will do an initial check of your submission and then pass it on for final g
 
 ### Rubric
 
-> [!NOTE]
+> [!IMPORTANT]
 >
 > If you did not collaborate with a peer as required by following prerequisites then do not submit for this deliverable.
 
