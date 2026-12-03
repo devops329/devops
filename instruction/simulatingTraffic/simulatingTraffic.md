@@ -147,6 +147,38 @@ Bought too many pizzas... 500
 ```
 
 
+## Using GitHub Actions to generate traffic
+
+If you want to generate traffic but don't want it to be tied to you development environment being available you can use GitHub Actions to run the script for you.
+
+1. If you commit the `generatePizzaTraffic.sh` script to the root of your pizza service repository.
+1. Create a Actions pipeline that runs the script on a manual trigger.
+    ```yml
+    name: Generate traffic
+
+    on:
+      workflow_dispatch:
+        inputs:
+          url:
+            description: 'Pizza server URL'
+            required: true
+            type: string
+    jobs:
+      generate-traffic:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Checkout repository
+            uses: actions/checkout@v4
+          - name: Run traffic generation script
+            run: bash generatePizzaTraffic.sh ${{ github.event.inputs.url }}
+    ```
+1. Manually trigger the workflow and provide the target pizza server.
+  ![triggerTrafficWorkflow.png](triggerTrafficWorkflow.png)
+1. Watch the requests flow!
+  ![executingTrafficWorkflow.png](executingTrafficWorkflow.png)
+
+You can cancel the workflow as desired or GitHub will automatically cancel the workflow after 6 hours.
+
 ## ☑ Exercise
 
 
