@@ -32,6 +32,10 @@ We are looking for a Junior QA and DevOps Engineer to join our growing Software 
 - Leadership - Evaluate the practical and ethical implications of QA and DevOps decisions, strengthening integrity and responsible stewardship of technology and its impact on others.
 - Learning - Assess emerging tools and practices in quality assurance and DevOps, fostering lifelong learning, curiosity, and creativity while magnifying the ability to serve and bless others.
 
+## Final Instructions
+
+You may not use any external resources during the interview. This includes the course material, internet content, or AI. Using any external resources will result in a failing grade.
+
 ## Assessment Definition
 
 ```json
@@ -43,6 +47,7 @@ We are looking for a Junior QA and DevOps Engineer to join our growing Software 
   "difficulty": 1,
   "practiceMode": true,
   "finalMode": true,
-  "learningOutcomes": "- Automation - Design and implement automated testing and delivery workflows, valuing disciplined practices that foster trust, quality, and continuous improvement.\n- Observability - Analyze software systems using evidence and metrics, cultivating intellectual humility and informed judgment.\n- Collaboration - Collaborate effectively with peers to improve software quality and delivery, developing habits of respect, accountability, and Christlike service.\n- Leadership - Evaluate the practical and ethical implications of QA and DevOps decisions, strengthening integrity and responsible stewardship of technology and its impact on others.\n- Learning - Assess emerging tools and practices in quality assurance and DevOps, fostering lifelong learning, curiosity, and creativity while magnifying the ability to serve and bless others."
+  "learningOutcomes": "- Automation - Design and implement automated testing and delivery workflows, valuing disciplined practices that foster trust, quality, and continuous improvement.\n- Observability - Analyze software systems using evidence and metrics, cultivating intellectual humility and informed judgment.\n- Collaboration - Collaborate effectively with peers to improve software quality and delivery, developing habits of respect, accountability, and Christlike service.\n- Leadership - Evaluate the practical and ethical implications of QA and DevOps decisions, strengthening integrity and responsible stewardship of technology and its impact on others.\n- Learning - Assess emerging tools and practices in quality assurance and DevOps, fostering lifelong learning, curiosity, and creativity while magnifying the ability to serve and bless others.",
+  "finalInstructions": "You may not use any external resources during the interview. This includes the course material, internet content, or AI. Using any external resources will result in a failing grade."
 }
 ```
