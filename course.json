@@ -1225,7 +1225,7 @@
           }
         },
         {
-          "title": "Wrap up",
+          "title": "Wrap-up",
           "type": "instruction",
           "path": "instruction/wrapUp/wrapUp.md",
           "id": "8cfd04f3-ec28-40e8-b747-67e50fa6ef5a",
