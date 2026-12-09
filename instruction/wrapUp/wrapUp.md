@@ -1,4 +1,4 @@
-# Wrap up
+# Wrap-up
 
 We hope that you have enjoyed learning how to assure the quality of an application, deploy it to a production environment, and monitor its state. The concepts you have mastered from this instruction are the same ones that professional software engineers use on a daily basis.
 
