@@ -43,7 +43,10 @@ With the proper metrics in place you can then trigger alerts to resolve the inci
 
 ## Simulate traffic
 
-You will need to simulate traffic in order for most failures to trigger. Consider using the [simulating traffic](../simulatingTraffic/simulatingTraffic.md) Curl commands that were described previously. It is also helpful to use the chaos endpoint you created in the [chaos testing assignment](../chaosTesting/chaosTesting.md#-assignment) to make sure your alerts are working correctly.
+> [!IMPORTANT]
+> Make sure you are simulating traffic for the entire period of your chaos testing. Without that there will be nothing to trigger failures and your alerts.
+
+You will need to simulate traffic in order for most failures to trigger. Consider using suggestions from the [simulating traffic](../simulatingTraffic/simulatingTraffic.md) topic that was described previously. It is also helpful to use the chaos endpoint you created in the [chaos testing assignment](../chaosTesting/chaosTesting.md#-assignment) to make sure your alerts are working correctly.
 
 You can also generate significant latency and failure from the Pizza Factory by ordering twenty or more pizzas in a single order.
 
