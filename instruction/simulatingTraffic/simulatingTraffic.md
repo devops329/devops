@@ -152,7 +152,7 @@ Bought too many pizzas... 500
 If you want to generate traffic but don't want it to be tied to you development environment being available you can use GitHub Actions to run the script for you.
 
 1. Commit the `generatePizzaTraffic.sh` script to the root of your pizza service repository.
-1. Create a Actions pipeline that runs the script on a manual trigger.
+1. Create a GitHub Actions pipeline that runs the script on a manual trigger.
     ```yml
     name: Generate traffic
 
