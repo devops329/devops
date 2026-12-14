@@ -38,9 +38,9 @@
 
 - Wed Jan 6, 2027: First day of class
 - Sat Jan 13, 2027: Drop deadline
-- Sun Jan 18, 2026: Holiday
+- Sun Jan 18, 2027: Holiday
 - Mon Feb 15, 2027: Holiday
-- Wed Apr 1, 2026: Withdraw deadline
-- Wed Apr 8, 2026: No class
-- Tue Apr 14, 2026: Last day of class
-- Tue Apr 21, 2026: Last day of finals
+- Wed Apr 1, 2027: Withdraw deadline
+- Wed Apr 8, 2027: No class
+- Tue Apr 14, 2027: Last day of class
+- Tue Apr 21, 2027: Last day of finals
