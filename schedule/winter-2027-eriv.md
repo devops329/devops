@@ -36,9 +36,9 @@
 
 ## Special days
 
-- **Sep 2 2026**: First day of class
-- **Sep 7 2026**: Holiday
-- **Sep 10 2026**: Drop deadline
+- Wed Jan 6, 2027: First day of class
+- Mon Jan 18, 2027: Holiday
+- Sat Jan 13, 7: Drop deadline
 - **Feb 16 2026**: Holiday
 - **Nov 24 2026**: Withdraw deadline
 - **Nov 25 2026**: No class
