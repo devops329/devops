@@ -31,9 +31,6 @@
   "modules": [
     {
       "title": "Course info",
-      "externalRefs": {
-        "canvasModuleId": 443999
-      },
       "topics": [
         {
           "title": "Home",
@@ -42,10 +39,7 @@
           "state": "published",
           "interactions": [
             "c4a3c902-38d2-4e23-ac1a-8b1695c61b75"
-          ],
-          "externalRefs": {
-            "canvasPageId": 1765793
-          }
+          ]
         },
         {
           "title": "Syllabus",
@@ -89,7 +83,7 @@
     {
       "title": "Getting started",
       "externalRefs": {
-        "canvasModuleId": 444000
+        "canvasModuleId": 444009
       },
       "topics": [
         {
@@ -204,7 +198,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563371
+            "canvasAssignmentId": 1563388
           }
         },
         {
@@ -219,7 +213,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563372
+            "canvasAssignmentId": 1563389
           }
         },
         {
@@ -233,7 +227,7 @@
     {
       "title": "Simple deployment",
       "externalRefs": {
-        "canvasModuleId": 444001
+        "canvasModuleId": 444010
       },
       "topics": [
         {
@@ -299,7 +293,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563373
+            "canvasAssignmentId": 1563390
           }
         },
         {
@@ -365,7 +359,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563374
+            "canvasAssignmentId": 1563391
           }
         },
         {
@@ -381,7 +375,7 @@
     {
       "title": "Quality assurance",
       "externalRefs": {
-        "canvasModuleId": 444002
+        "canvasModuleId": 444011
       },
       "topics": [
         {
@@ -484,7 +478,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563375
+            "canvasAssignmentId": 1563392
           }
         },
         {
@@ -527,7 +521,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563376
+            "canvasAssignmentId": 1563393
           }
         },
         {
@@ -579,7 +573,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563377
+            "canvasAssignmentId": 1563394
           }
         }
       ]
@@ -587,7 +581,7 @@
     {
       "title": "Cloud deployment",
       "externalRefs": {
-        "canvasModuleId": 444003
+        "canvasModuleId": 444012
       },
       "topics": [
         {
@@ -668,7 +662,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563378
+            "canvasAssignmentId": 1563395
           }
         },
         {
@@ -745,7 +739,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563379
+            "canvasAssignmentId": 1563396
           }
         },
         {
@@ -790,7 +784,7 @@
     {
       "title": "Observability",
       "externalRefs": {
-        "canvasModuleId": 444004
+        "canvasModuleId": 444013
       },
       "topics": [
         {
@@ -861,7 +855,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563380
+            "canvasAssignmentId": 1563397
           }
         },
         {
@@ -926,7 +920,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563381
+            "canvasAssignmentId": 1563398
           }
         },
         {
@@ -963,7 +957,7 @@
     {
       "title": "E2E testing",
       "externalRefs": {
-        "canvasModuleId": 444005
+        "canvasModuleId": 444014
       },
       "topics": [
         {
@@ -1008,7 +1002,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563382
+            "canvasAssignmentId": 1563399
           }
         }
       ]
@@ -1016,7 +1010,7 @@
     {
       "title": "Failure testing",
       "externalRefs": {
-        "canvasModuleId": 444006
+        "canvasModuleId": 444015
       },
       "topics": [
         {
@@ -1116,7 +1110,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563383
+            "canvasAssignmentId": 1563400
           }
         }
       ]
@@ -1124,7 +1118,7 @@
     {
       "title": "Penetration testing",
       "externalRefs": {
-        "canvasModuleId": 444007
+        "canvasModuleId": 444016
       },
       "topics": [
         {
@@ -1177,7 +1171,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563384
+            "canvasAssignmentId": 1563401
           }
         }
       ]
@@ -1185,7 +1179,7 @@
     {
       "title": "Conclusion",
       "externalRefs": {
-        "canvasModuleId": 444008
+        "canvasModuleId": 444017
       },
       "topics": [
         {
@@ -1208,7 +1202,7 @@
           ],
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563385
+            "canvasAssignmentId": 1563402
           }
         },
         {
@@ -1220,7 +1214,7 @@
           "state": "published",
           "description": "",
           "externalRefs": {
-            "canvasAssignmentId": 1563386
+            "canvasAssignmentId": 1563403
           }
         },
         {
