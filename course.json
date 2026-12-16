@@ -33,7 +33,7 @@
     {
       "title": "Course info",
       "externalRefs": {
-        "canvasModuleId": 444018
+        "canvasModuleId": 443999
       },
       "topics": [
         {
@@ -90,7 +90,7 @@
     {
       "title": "Getting started",
       "externalRefs": {
-        "canvasModuleId": 444019
+        "canvasModuleId": 444000
       },
       "topics": [
         {
@@ -234,7 +234,7 @@
     {
       "title": "Simple deployment",
       "externalRefs": {
-        "canvasModuleId": 444020
+        "canvasModuleId": 444001
       },
       "topics": [
         {
@@ -382,7 +382,7 @@
     {
       "title": "Quality assurance",
       "externalRefs": {
-        "canvasModuleId": 444021
+        "canvasModuleId": 444002
       },
       "topics": [
         {
@@ -588,7 +588,7 @@
     {
       "title": "Cloud deployment",
       "externalRefs": {
-        "canvasModuleId": 444022
+        "canvasModuleId": 444003
       },
       "topics": [
         {
@@ -791,7 +791,7 @@
     {
       "title": "Observability",
       "externalRefs": {
-        "canvasModuleId": 444023
+        "canvasModuleId": 444004
       },
       "topics": [
         {
@@ -964,7 +964,7 @@
     {
       "title": "E2E testing",
       "externalRefs": {
-        "canvasModuleId": 444024
+        "canvasModuleId": 444005
       },
       "topics": [
         {
@@ -1017,7 +1017,7 @@
     {
       "title": "Failure testing",
       "externalRefs": {
-        "canvasModuleId": 444025
+        "canvasModuleId": 444006
       },
       "topics": [
         {
@@ -1125,7 +1125,7 @@
     {
       "title": "Penetration testing",
       "externalRefs": {
-        "canvasModuleId": 444026
+        "canvasModuleId": 444007
       },
       "topics": [
         {
@@ -1186,7 +1186,7 @@
     {
       "title": "Conclusion",
       "externalRefs": {
-        "canvasModuleId": 444027
+        "canvasModuleId": 444008
       },
       "topics": [
         {
