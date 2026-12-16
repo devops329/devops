@@ -1,6 +1,10 @@
 {
   "title": "CS 329 Quality Assurance & DevOps",
   "links": {},
+  "externalRefs": {
+    "canvasCourseId": "39606",
+    "canvasScheduleFileId": "5492c5da-5eeb-4dfc-a014-42a0e03c5eaa"
+  },
   "schedule": {
     "id": "4cf43677-b255-424e-854f-e2a9418ddb5c",
     "files": [
@@ -27,6 +31,9 @@
   "modules": [
     {
       "title": "Course info",
+      "externalRefs": {
+        "canvasModuleId": 443999
+      },
       "topics": [
         {
           "title": "Home",
@@ -35,7 +42,10 @@
           "state": "published",
           "interactions": [
             "c4a3c902-38d2-4e23-ac1a-8b1695c61b75"
-          ]
+          ],
+          "externalRefs": {
+            "canvasPageId": 1765793
+          }
         },
         {
           "title": "Syllabus",
@@ -78,6 +88,9 @@
     },
     {
       "title": "Getting started",
+      "externalRefs": {
+        "canvasModuleId": 444000
+      },
       "topics": [
         {
           "title": "Overview",
@@ -189,7 +202,10 @@
           "interactions": [
             "ad9f8fcc-e180-430a-aef1-9cce645bad04"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563371
+          }
         },
         {
           "title": "⭐ Curiosity report",
@@ -201,7 +217,10 @@
           "interactions": [
             "9778d76b-fad6-4c91-aba0-7bf564af9c50"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563372
+          }
         },
         {
           "title": "Deliverable Frequently Asked Questions",
@@ -213,6 +232,9 @@
     },
     {
       "title": "Simple deployment",
+      "externalRefs": {
+        "canvasModuleId": 444001
+      },
       "topics": [
         {
           "title": "JWT Pizza Service",
@@ -275,7 +297,10 @@
           "interactions": [
             "4261e0b4-655b-4740-9f3b-52f50d1fa29f"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563373
+          }
         },
         {
           "title": "Automation",
@@ -338,7 +363,10 @@
           "interactions": [
             "86fcd4b4-0b56-4c6b-8e23-9bb967f9c061"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563374
+          }
         },
         {
           "title": "⓶ Video",
@@ -352,6 +380,9 @@
     },
     {
       "title": "Quality assurance",
+      "externalRefs": {
+        "canvasModuleId": 444002
+      },
       "topics": [
         {
           "title": "Testing",
@@ -451,7 +482,10 @@
           "interactions": [
             "57ca73af-feb2-4abb-8e37-1c542c7f4fb9"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563375
+          }
         },
         {
           "title": "⓷ Video",
@@ -491,7 +525,10 @@
           "interactions": [
             "20b2c9ef-5f27-4aa9-bc34-bfc8cdd04199"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563376
+          }
         },
         {
           "title": "⓸ Video",
@@ -540,12 +577,18 @@
           "interactions": [
             "6c137756-4306-431c-bec8-bc44706cff71"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563377
+          }
         }
       ]
     },
     {
       "title": "Cloud deployment",
+      "externalRefs": {
+        "canvasModuleId": 444003
+      },
       "topics": [
         {
           "title": "Cloud deployment",
@@ -623,7 +666,10 @@
           "interactions": [
             "837b0841-1061-45bb-ae57-47337885f8cd"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563378
+          }
         },
         {
           "title": "AWS RDS MySQL",
@@ -697,7 +743,10 @@
           "interactions": [
             "21790c67-c8b2-479f-ab30-e6397159b329"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563379
+          }
         },
         {
           "title": "⓻ Video",
@@ -740,6 +789,9 @@
     },
     {
       "title": "Observability",
+      "externalRefs": {
+        "canvasModuleId": 444004
+      },
       "topics": [
         {
           "title": "Observability",
@@ -807,7 +859,10 @@
           "interactions": [
             "ed3699cd-7a05-47e6-8383-8c31ba6b18a5"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563380
+          }
         },
         {
           "title": "Versioning",
@@ -869,7 +924,10 @@
           "interactions": [
             "7ed20ebf-7a25-4550-a977-bbf7ce055c60"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563381
+          }
         },
         {
           "title": "☑ Grafana annotations",
@@ -904,6 +962,9 @@
     },
     {
       "title": "E2E testing",
+      "externalRefs": {
+        "canvasModuleId": 444005
+      },
       "topics": [
         {
           "title": "Synthetic testing",
@@ -945,12 +1006,18 @@
           "interactions": [
             "69839e67-9763-4434-a6d8-4e0713380a08"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563382
+          }
         }
       ]
     },
     {
       "title": "Failure testing",
+      "externalRefs": {
+        "canvasModuleId": 444006
+      },
       "topics": [
         {
           "title": "Failure",
@@ -1047,12 +1114,18 @@
           "interactions": [
             "0fc6c832-d9b7-470f-a3b5-f09b675079f2"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563383
+          }
         }
       ]
     },
     {
       "title": "Penetration testing",
+      "externalRefs": {
+        "canvasModuleId": 444007
+      },
       "topics": [
         {
           "title": "Security",
@@ -1102,12 +1175,18 @@
           "interactions": [
             "088a9049-e569-4f36-9ee7-aca2ce343435"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563384
+          }
         }
       ]
     },
     {
       "title": "Conclusion",
+      "externalRefs": {
+        "canvasModuleId": 444008
+      },
       "topics": [
         {
           "title": "AI in DevOps",
@@ -1127,7 +1206,10 @@
           "interactions": [
             "e144e3cc-c7da-412a-9814-914e96955809"
           ],
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563385
+          }
         },
         {
           "title": "Final - Job Interview",
@@ -1136,7 +1218,10 @@
           "path": "instruction/final-job-interview/final-job-interview.md",
           "id": "d3848a4e-c0a3-4f61-8ecc-4b2f9673f65d",
           "state": "published",
-          "description": ""
+          "description": "",
+          "externalRefs": {
+            "canvasAssignmentId": 1563386
+          }
         },
         {
           "title": "Wrap-up",
