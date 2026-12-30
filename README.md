@@ -1,4 +1,4 @@
-# BYU QA and DevOps `cs329`
+# BYU CS 329 – Quality Assurance and DevOps
 
 ![DevOps Cover](https://raw.githubusercontent.com/devops329/devops/refs/heads/main/devopscover.jpg)
 
